@@ -6,7 +6,7 @@
 	"devDependencies": {
 		"@babel/preset-react": "^7.23.3",
 		"@babel/preset-typescript": "^7.23.3",
-		"@pmmmwh/react-refresh-webpack-plugin": "^0.5.10",
+		"@pmmmwh/react-refresh-webpack-plugin": "^0.5.17",
 		"@svgr/webpack": "^8.0.1",
 		"@types/react": "^18.2.0",
 		"@types/react-dom": "^18.2.1",
@@ -48,9 +48,9 @@
 		"typescript": "^5.0.4",
 		"typescript-plugin-css-modules": "^5.0.1",
 		"url-loader": "^4.1.1",
-		"webpack": "^5.81.0",
+		"webpack": "^5.104.1",
 		"webpack-cli": "^5.0.2",
-		"webpack-dev-server": "^4.15.0"
+		"webpack-dev-server": "^5.2.2"
 	},
 	"scripts": {
 		"build": "cross-env NODE_ENV=production webpack --config webpack/webpack.config.js --env env=prod",
